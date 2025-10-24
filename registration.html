@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Engineering College — Registration</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container-limited d-flex justify-content-between align-items-center">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="Engineering College logo" style="height:46px;"></a>
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid p-0">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">Programs</a></li>
+              <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+              <li class="nav-item"><a class="nav-link" href="student-life.html">Student Life</a></li>
+              <li class="nav-item"><a class="nav-link" href="registration.html">Registration</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container-limited" style="padding-top:1.5rem">
+      <h1>Student Registration</h1>
+      <p class="lead">Complete this registration to start your application. Fields marked required must be filled in.</p>
+
+      <div id="regSuccess" aria-live="polite"></div>
+
+      <form id="registrationForm" class="form-card" aria-describedby="regNote" novalidate>
+        <div id="regNote" class="small" style="margin-bottom:1rem">All required fields must be completed. We will contact you by email about next steps.</div>
+
+        <div class="form-row">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" type="text" required>
+        </div>
+
+        <div class="form-row">
+          <label for="regEmail">Email</label>
+          <input id="regEmail" type="email" required>
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone</label>
+          <input id="phone" type="tel" inputmode="tel" required>
+        </div>
+
+        <div class="form-row">
+          <label for="program">Desired Program</label>
+          <select id="program" required>
+            <option value="">Choose a program</option>
+            <option>Software Engineering</option>
+            <option>Mechanical Engineering</option>
+            <option>Civil Engineering</option>
+            <option>Electrical & Electronic</option>
+            <option>Data Science & AI</option>
+          </select>
+        </div>
+
+        <fieldset class="form-row" aria-label="Study mode" style="margin-bottom:1rem">
+          <legend style="font-weight:600">Study Mode</legend>
+          <div>
+            <label><input type="radio" name="studyMode" value="fulltime"> Full-time</label>
+          </div>
+          <div>
+            <label><input type="radio" name="studyMode" value="parttime"> Part-time</label>
+          </div>
+        </fieldset>
+
+        <div class="form-row">
+          <label for="intake">Intended Intake</label>
+          <input id="intake" type="date" required>
+        </div>
+
+        <div class="form-row">
+          <label for="password">Password</label>
+          <input id="password" type="password" required aria-describedby="passwordHelp">
+          <div id="passwordHelp" class="small">At least 8 characters.</div>
+        </div>
+
+        <div class="form-row">
+          <label for="confirmPassword">Confirm password</label>
+          <input id="confirmPassword" type="password" required>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <input id="agree" type="checkbox" required> I agree to the privacy policy and terms.*
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label for="optional">Scholarship interest (optional)</label>
+          <input id="optional" type="text" placeholder="Interested in scholarship?">
+        </div>
+
+        <div style="display:flex;gap:.5rem;align-items:center">
+          <button class="btn-primary btn" type="submit">Submit registration</button>
+          <button type="reset" class="btn-ghost btn">Reset</button>
+        </div>
+      </form>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-limited d-flex justify-content-between align-items-start">
+      <div><img src="assets/logo.svg" alt="" style="height:34px"></div>
+      <div class="small"><a href="index.html">Home</a> · <a href="about.html">Programs</a> · <a href="admissions.html">Admissions</a></div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
